@@ -64,6 +64,32 @@
             padding-left: 20px;
         }
 
+        .project:not(.has-thumb) {
+            padding-left: 240px;
+        }
+
+        .project.has-thumb {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .thumb {
+            flex: 0 0 200px;
+        }
+
+        .thumb img, .thumb video {
+            width: 100%;
+            display: block;
+            border-radius: 4px;
+            border: 1px solid #eee;
+        }
+
+        .project-body {
+            flex: 1;
+            min-width: 0;
+        }
+
         .project-title {
             font-weight: bold;
             margin-bottom: 5px;
@@ -119,6 +145,21 @@
             h2 {
                 font-size: 1.3rem;
             }
+
+            .project:not(.has-thumb) {
+                padding-left: 20px;
+            }
+
+            .project.has-thumb {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .thumb {
+                flex: none;
+                width: 100%;
+                max-width: 400px;
+            }
         }
     </style>
 </head>
@@ -154,28 +195,37 @@
     <div class="section">
         <h2>Research</h2>
 
-        <div class="project">
-            <div class="project-title">Steerable 4D Robot World Model</div>
-            <div class="project-meta">Stanford Geometric Computation Group · Prof. Leonidas Guibas, Yang Zheng, Dr. Yining Hong · Jun 2026 – Present</div>
-            <div class="project-description">Fine-tuned a video diffusion model to jointly generate video and 3D point clouds, forming a 4D robot world model that agents can steer via metric 4D points.</div>
-            <div class="venue"><strong>CVPR 2027</strong> (under review) · Co-first author</div>
-            <div class="links"><a href="https://drive.google.com/file/d/15SdD7899xrJI47C7cmqvAz-15wn21PAb/view?usp=sharing">Paper</a> <a href="https://lol-png.github.io/bri4dge/">Project Page</a></div>
+        <div class="project has-thumb">
+            <div class="thumb"><video src="images/4d_world_model.mp4" poster="images/4d_world_model_poster.jpg" autoplay muted loop playsinline></video></div>
+            <div class="project-body">
+                <div class="project-title">Steerable 4D Robot World Model</div>
+                <div class="project-meta">Stanford Geometric Computation Group · Prof. Leonidas Guibas, Yang Zheng, Dr. Yining Hong · Jun 2026 – Present</div>
+                <div class="project-description">Fine-tuned a video diffusion model to jointly generate video and 3D point clouds, forming a 4D robot world model that agents can steer via metric 4D points.</div>
+                <div class="venue"><strong>CVPR 2027</strong> (under review) · Co-first author</div>
+                <div class="links"><a href="https://drive.google.com/file/d/15SdD7899xrJI47C7cmqvAz-15wn21PAb/view?usp=sharing">Paper</a> <a href="https://lol-png.github.io/bri4dge/">Project Page</a></div>
+            </div>
         </div>
 
-        <div class="project">
-            <div class="project-title">JAM: Effective Coupling of World and Action in World-Action Model Pretraining</div>
-            <div class="project-meta">Stanford Geometric Computation Group · Prof. Leonidas Guibas, Dr. Yining Hong · Jun 2026 – Present</div>
-            <div class="project-description">Pretrained JAM, a 6B-parameter world-action model with multi-expert video and action streams coupled through joint attention; a single model adapts to mono-arm, bimanual, and mobile robots.</div>
-            <div class="venue"><strong>CVPR 2027</strong> (under review) · Second author</div>
-            <div class="links"><a href="https://arxiv.org/abs/2612.00657">arXiv</a></div>
+        <div class="project has-thumb">
+            <div class="thumb"><img src="images/jam.jpg" alt="JAM overview" loading="lazy"></div>
+            <div class="project-body">
+                <div class="project-title">JAM: Effective Coupling of World and Action in World-Action Model Pretraining</div>
+                <div class="project-meta">Stanford Geometric Computation Group · Prof. Leonidas Guibas, Dr. Yining Hong · Jun 2026 – Present</div>
+                <div class="project-description">Pretrained JAM, a 6B-parameter world-action model with multi-expert video and action streams coupled through joint attention; a single model adapts to mono-arm, bimanual, and mobile robots.</div>
+                <div class="venue"><strong>CVPR 2027</strong> (under review) · Second author</div>
+                <div class="links"><a href="https://arxiv.org/abs/2612.00657">arXiv</a></div>
+            </div>
         </div>
 
-        <div class="project">
-            <div class="project-title">TrAct: Bridging Robot Control and Visual Prediction with Visual Tracks</div>
-            <div class="project-meta">Stanford Vision and Learning Lab · Prof. Fei-Fei Li, Prof. Jiajun Wu, Dr. Raven Huang, Yunzhi Zhang · Jun 2025 – Present</div>
-            <div class="project-description">Built TrAct, a robot decision framework that uses visual tracks to link a VLA policy, a track-conditioned video diffusion world model, and a VLM reward model. Improved task success from 27% to 55% in simulation and 49% to 76% on a real Franka arm, and demonstrated sim-to-real transfer and cross-embodiment generalization (Franka → UR5).</div>
-            <div class="venue"><strong>ICRA 2027</strong> (under review) · <strong>CoRL 2026 TAG Workshop</strong> (oral) · Co-first author</div>
-            <div class="links"><a href="https://arxiv.org/abs/2608.24101">arXiv</a> <a href="https://openreview.net/forum?id=VVWcT5VcYi">OpenReview</a> <a href="https://lol-png.github.io/tract/">Project Page</a></div>
+        <div class="project has-thumb">
+            <div class="thumb"><video src="images/tract.mp4" poster="images/tract_poster.jpg" autoplay muted loop playsinline></video></div>
+            <div class="project-body">
+                <div class="project-title">TrAct: Bridging Robot Control and Visual Prediction with Visual Tracks</div>
+                <div class="project-meta">Stanford Vision and Learning Lab · Prof. Fei-Fei Li, Prof. Jiajun Wu, Dr. Raven Huang, Yunzhi Zhang · Jun 2025 – Present</div>
+                <div class="project-description">Built TrAct, a robot decision framework that uses visual tracks to link a VLA policy, a track-conditioned video diffusion world model, and a VLM reward model. Improved task success from 27% to 55% in simulation and 49% to 76% on a real Franka arm, and demonstrated sim-to-real transfer and cross-embodiment generalization (Franka → UR5).</div>
+                <div class="venue"><strong>ICRA 2027</strong> (under review) · <strong>CoRL 2026 TAG Workshop</strong> (oral) · Co-first author</div>
+                <div class="links"><a href="https://arxiv.org/abs/2608.24101">arXiv</a> <a href="https://openreview.net/forum?id=VVWcT5VcYi">OpenReview</a> <a href="https://lol-png.github.io/tract/">Project Page</a></div>
+            </div>
         </div>
 
         <div class="project">
@@ -184,12 +234,15 @@
             <div class="project-description">Developed a robot action model using Action Chunking Transformers (ACT) for collaborative human-robot manipulation tasks with the DaVinci surgical system. Integrated ACT into real-world collaborative workflows via custom ROS nodes and Isaac Sim for training and evaluation.</div>
         </div>
 
-        <div class="project">
-            <div class="project-title">Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics</div>
-            <div class="project-meta">Collaborative Haptics and Robotics in Medicine Lab · Prof. Allison Okamura, Dr. Alaa Eldin Abdelaal · Jun 2025 – Dec 2025</div>
-            <div class="project-description">Designed the data collection platform for the multi-arm da Vinci surgical robot as part of Open-H-Embodiment, a collaboration with NVIDIA and 50+ institutions for the largest open dataset of medical robotic video with synchronized kinematics, spanning platforms including the da Vinci and dVRK. The dataset enabled GR00T-H, the first open vision-language-action foundation model for medical robotics, and Cosmos-H-Surgical-Simulator, a multi-embodiment surgical world model.</div>
-            <div class="venue">In submission · Co-author</div>
-            <div class="links"><a href="https://arxiv.org/abs/2604.21017">arXiv</a> <a href="https://open-h.github.io/open-h-embodiment/">Project Page</a></div>
+        <div class="project has-thumb">
+            <div class="thumb"><img src="images/open_h.jpg" alt="Open-H-Embodiment dataset collage" loading="lazy"></div>
+            <div class="project-body">
+                <div class="project-title">Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics</div>
+                <div class="project-meta">Collaborative Haptics and Robotics in Medicine Lab · Prof. Allison Okamura, Dr. Alaa Eldin Abdelaal · Jun 2025 – Dec 2025</div>
+                <div class="project-description">Designed the data collection platform for the multi-arm da Vinci surgical robot as part of Open-H-Embodiment, a collaboration with NVIDIA and 50+ institutions for the largest open dataset of medical robotic video with synchronized kinematics, spanning platforms including the da Vinci and dVRK. The dataset enabled GR00T-H, the first open vision-language-action foundation model for medical robotics, and Cosmos-H-Surgical-Simulator, a multi-embodiment surgical world model.</div>
+                <div class="venue">In submission · Co-author</div>
+                <div class="links"><a href="https://arxiv.org/abs/2604.21017">arXiv</a> <a href="https://open-h.github.io/open-h-embodiment/">Project Page</a></div>
+            </div>
         </div>
 
         <div class="project">
@@ -212,18 +265,24 @@
     <div class="section">
         <h2>Projects</h2>
 
-        <div class="project">
-            <div class="project-title">TORQ: Turn Any Car into a Self-Driving Vehicle</div>
-            <div class="project-meta">TreeHacks 2026 · 1st Place, NVIDIA Edge AI Track · Feb 2026</div>
-            <div class="project-description">Retrofitted a 2018 Honda Accord into a self-driving vehicle using an NVIDIA Jetson AGX Thor, comma.ai Red Panda CAN bus adapter, and Holoscan Sensor Bridge with dual cameras routed via a Lattice FPGA. Designed a dual-layer architecture combining NVIDIA Alpamayo R1 for scene reasoning with a sunnypilot-based (ViT, CNN, MLP) control loop running at 20 Hz.</div>
-            <div class="links"><a href="https://devpost.com/software/1194707#updates">Devpost</a> <a href="https://github.com/bryandong24/treehacks2026">GitHub</a></div>
+        <div class="project has-thumb">
+            <div class="thumb"><img src="images/torq.jpg" alt="TORQ self-driving retrofit" loading="lazy"></div>
+            <div class="project-body">
+                <div class="project-title">TORQ: Turn Any Car into a Self-Driving Vehicle</div>
+                <div class="project-meta">TreeHacks 2026 · 1st Place, NVIDIA Edge AI Track · Feb 2026</div>
+                <div class="project-description">Retrofitted a 2018 Honda Accord into a self-driving vehicle using an NVIDIA Jetson AGX Thor, comma.ai Red Panda CAN bus adapter, and Holoscan Sensor Bridge with dual cameras routed via a Lattice FPGA. Designed a dual-layer architecture combining NVIDIA Alpamayo R1 for scene reasoning with a sunnypilot-based (ViT, CNN, MLP) control loop running at 20 Hz.</div>
+                <div class="links"><a href="https://devpost.com/software/1194707#updates">Devpost</a> <a href="https://github.com/bryandong24/treehacks2026">GitHub</a></div>
+            </div>
         </div>
 
-        <div class="project">
-            <div class="project-title">Dexter: Scan Real-World Environments into Virtual Maps</div>
-            <div class="project-meta">HackMIT 2025 · 2nd Place, MentraGlass Sponsor Challenge · Sep 2025</div>
-            <div class="project-description">Scans real-world environments through binocular vision on Mentra smart glasses, reconstructing 3D scenes through a fine-tuned Depth Prediction Transformer for shape and structure inference. Segments objects and projects 2D views into a conglomerated 3D segmented point cloud.</div>
-            <div class="links"><a href="https://plume.hackmit.org/project/ugfun-gvyux-bbxmw-kdmvi">Project Page</a> <a href="https://github.com/Timothy2105/dexter">GitHub</a></div>
+        <div class="project has-thumb">
+            <div class="thumb"><img src="images/dexter.jpg" alt="Dexter 3D reconstruction" loading="lazy"></div>
+            <div class="project-body">
+                <div class="project-title">Dexter: Scan Real-World Environments into Virtual Maps</div>
+                <div class="project-meta">HackMIT 2025 · 2nd Place, MentraGlass Sponsor Challenge · Sep 2025</div>
+                <div class="project-description">Scans real-world environments through binocular vision on Mentra smart glasses, reconstructing 3D scenes through a fine-tuned Depth Prediction Transformer for shape and structure inference. Segments objects and projects 2D views into a conglomerated 3D segmented point cloud.</div>
+                <div class="links"><a href="https://plume.hackmit.org/project/ugfun-gvyux-bbxmw-kdmvi">Project Page</a> <a href="https://github.com/Timothy2105/dexter">GitHub</a></div>
+            </div>
         </div>
 
         <div class="project">

@@ -59,6 +59,14 @@
             margin-bottom: 40px;
         }
 
+        .subhead {
+            font-size: 1.15rem;
+            font-weight: normal;
+            font-style: italic;
+            color: #555;
+            margin: 35px 0 20px;
+        }
+
         .project {
             margin-bottom: 25px;
             padding-left: 20px;
@@ -211,22 +219,20 @@
             <div class="thumb"><video src="images/bri4dge_teaser.mp4" poster="images/bri4dge_teaser_poster.jpg" autoplay muted loop playsinline></video></div>
             <div class="project-body">
                 <div class="project-title">Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering</div>
-                <div class="project-meta">Stanford Geometric Computation Group · Prof. Leonidas Guibas, Yang Zheng, Dr. Yining Hong · Jun 2026 – Present</div>
+                <div class="project-meta">Stanford Geometric Computation Group · Jun 2026 – Present</div>
                 <div class="authors"><strong>Howard Ji</strong>*, Yang Zheng*, Chongkai Gao*, Boyang Deng, Yining Hong, Gordon Wetzstein, Leonidas Guibas <span class="note">(*equal contribution)</span></div>
                 <div class="project-description">Fine-tuned a video diffusion model to jointly generate video and 3D point clouds, forming a 4D robot world model that agents can steer via metric 4D points.</div>
-                <div class="venue"><strong>CVPR 2027</strong> (under review)</div>
                 <div class="links"><a href="https://lol-png.github.io/bri4dge/">Project Page</a></div>
             </div>
         </div>
 
         <div class="project has-thumb">
-            <div class="thumb"><img src="images/jam.jpg" alt="JAM overview" loading="lazy"></div>
+            <div class="thumb"><video src="images/jam_real.mp4" poster="images/jam_real.jpg" autoplay muted loop playsinline></video></div>
             <div class="project-body">
                 <div class="project-title">JAM: Effective Coupling of World and Action in World-Action Model Pretraining</div>
-                <div class="project-meta">Stanford Geometric Computation Group · Prof. Leonidas Guibas, Dr. Yining Hong · Jun 2026 – Present</div>
+                <div class="project-meta">Stanford Geometric Computation Group · Jun 2026 – Present</div>
                 <div class="authors">Lixuan He, <strong>Howard Ji</strong>, Howard Xiao, Chenyuan Zhou, Yang You, Yi Ma, Yining Hong, Gordon Wetzstein, Leonidas Guibas</div>
                 <div class="project-description">Pretrained JAM, a 6B-parameter world-action model with multi-expert video and action streams coupled through joint attention; a single model adapts to mono-arm, bimanual, and mobile robots.</div>
-                <div class="venue"><strong>CVPR 2027</strong> (under review)</div>
                 <div class="links"><a href="https://arxiv.org/abs/2612.00657">arXiv</a></div>
             </div>
         </div>
@@ -235,10 +241,10 @@
             <div class="thumb"><video src="images/tract.mp4" poster="images/tract_poster.jpg" autoplay muted loop playsinline></video></div>
             <div class="project-body">
                 <div class="project-title">TrAct: Bridging Robot Control and Visual Prediction with Visual Tracks</div>
-                <div class="project-meta">Stanford Vision and Learning Lab · Prof. Fei-Fei Li, Prof. Jiajun Wu, Dr. Raven Huang, Yunzhi Zhang · Jun 2025 – Present</div>
+                <div class="project-meta">Stanford Vision and Learning Lab · Jun 2025 – Present</div>
                 <div class="authors">Zhi Cao*, <strong>Howard Ji</strong>*, Kevin Zhang, Kuangzhi Ge, Li Fei-Fei, Jiajun Wu, Huang Huang <span class="note">(*equal contribution)</span></div>
                 <div class="project-description">Built TrAct, a robot decision framework that uses visual tracks to link a VLA policy, a track-conditioned video diffusion world model, and a VLM reward model. Improved task success from 27% to 55% in simulation and 49% to 76% on a real Franka arm, and demonstrated sim-to-real transfer and cross-embodiment generalization (Franka → UR5).</div>
-                <div class="venue"><strong>ICRA 2027</strong> (under review) · <strong>CoRL 2026 TAG Workshop</strong> (oral)</div>
+                <div class="venue"><strong>CoRL 2026 TAG Workshop</strong> (oral)</div>
                 <div class="links"><a href="https://arxiv.org/abs/2608.24101">arXiv</a> <a href="https://lol-png.github.io/tract/">Project Page</a></div>
             </div>
         </div>
@@ -247,51 +253,17 @@
             <div class="thumb"><img src="images/open_h.jpg" alt="Open-H-Embodiment dataset collage" loading="lazy"></div>
             <div class="project-body">
                 <div class="project-title">Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics</div>
-                <div class="project-meta">Collaborative Haptics and Robotics in Medicine Lab · Prof. Allison Okamura, Dr. Alaa Eldin Abdelaal · Jun 2025 – Dec 2025</div>
+                <div class="project-meta">Collaborative Haptics and Robotics in Medicine Lab · Jun 2025 – Dec 2025</div>
                 <div class="authors">Open-H-Embodiment Consortium: Nigel Nelson, Juo-Tung Chen, Jesse Haworth, …, <strong>Howard Ji</strong>, …, Allison M. Okamura, … <span class="note">(216 authors)</span></div>
                 <div class="project-description">Designed the data collection platform for the multi-arm da Vinci surgical robot as part of Open-H-Embodiment, a collaboration with NVIDIA and 50+ institutions for the largest open dataset of medical robotic video with synchronized kinematics, spanning platforms including the da Vinci and dVRK. The dataset enabled GR00T-H, the first open vision-language-action foundation model for medical robotics, and Cosmos-H-Surgical-Simulator, a multi-embodiment surgical world model.</div>
-                <div class="venue">In submission</div>
                 <div class="links"><a href="https://arxiv.org/abs/2604.21017">arXiv</a> <a href="https://open-h.github.io/open-h-embodiment/">Project Page</a></div>
             </div>
         </div>
 
-        <div class="project has-thumb">
-            <div class="thumb"><img src="images/pump_repressilator.jpg" alt="Repressilator: three repressors X, Y, Z" loading="lazy"></div>
-            <div class="project-body">
-                <div class="project-title">Stochastic and Deterministic Models of a Biological Oscillator</div>
-                <div class="project-meta">Read Lab, UC Irvine · Prof. Elizabeth Read, Dr. Junhao Gu · Jun 2022 – Aug 2023</div>
-                <div class="authors"><strong>Howard Ji</strong>, Jackson Solheid, Junhao Gu</div>
-                <div class="project-description">Compared stochastic and deterministic models of an oscillatory genetic circuit involving repressor proteins. Implemented the model in BioNetGen and investigated comparison techniques including periodograms, heat maps, and peak-finding.</div>
-                <div class="venue"><strong>PUMP Journal</strong></div>
-                <div class="links"><a href="https://doi.org/10.46787/pump.v6i0.3566">Paper</a></div>
-            </div>
-        </div>
-
-        <div class="project has-thumb">
-            <div class="thumb"><img src="images/ieee_autobot.jpg" alt="AutoBot robots climbing a real bridge column" loading="lazy"></div>
-            <div class="project-body">
-                <div class="project-title">Column-climbing Robot for Real-time Bridge Inspection</div>
-                <div class="project-meta">Independent Project · Feb 2022 – May 2023</div>
-                <div class="authors"><strong>Howard Ji</strong></div>
-                <div class="project-description">Developed an autonomous multi-robot system capable of climbing columns and mapping surface cracks in real-time. Achieved 82.6% mean average precision while climbing at 4.7 cm/s on real bridges.</div>
-                <div class="venue"><strong>IEEE GlobConET 2023</strong> · <em>2024 Regeneron Science Talent Search Finalist</em></div>
-                <div class="links"><a href="https://ieeexplore.ieee.org/document/10150133">Paper</a></div>
-            </div>
-        </div>
     </div>
 
     <div class="section">
         <h2>Projects</h2>
-
-        <div class="project has-thumb">
-            <div class="thumb portrait"><video src="images/pupper_fetch.mp4" poster="images/pupper_fetch_poster.jpg" autoplay muted loop playsinline controls></video></div>
-            <div class="project-body">
-                <div class="project-title">Pupper Plays Fetch</div>
-                <div class="project-meta">CS 123 Final Project, Stanford · Fall 2026</div>
-                <div class="project-description">A Stanford Pupper v3 quadruped with an SO-101 arm on its back that watches you throw a ping pong ball, chases it, picks it up with its own arm, and hands it back, or plays fetch by itself. Everything runs on board (Raspberry Pi 5 + Hailo-8L): a 10 Hz state machine, a fine-tuned YOLO ball detector, wrist-camera-guided grasping, and a walking policy retrained in simulation to carry the arm.</div>
-                <div class="links"><a href="https://pupper-fetch.github.io/">Project Page</a> <a href="https://github.com/Darrow8/pupper-final-project">GitHub</a></div>
-            </div>
-        </div>
 
         <div class="project has-thumb">
             <div class="thumb"><video src="images/torq_drive.mp4" poster="images/torq.jpg" autoplay muted loop playsinline></video></div>
@@ -304,7 +276,7 @@
         </div>
 
         <div class="project has-thumb">
-            <div class="thumb"><video src="images/dexter_prelude.mp4" poster="images/dexter.jpg" autoplay muted loop playsinline></video></div>
+            <div class="thumb"><video src="images/dexter_scans.mp4" poster="images/dexter_scans_poster.jpg" autoplay muted loop playsinline></video></div>
             <div class="project-body">
                 <div class="project-title">Dexter: Scan Real-World Environments into Virtual Maps</div>
                 <div class="project-meta">HackMIT 2025 · 2nd Place, MentraGlass Sponsor Challenge · Sep 2025</div>
@@ -340,6 +312,34 @@
                 <div class="project-meta">I2BL Lab, UCLA · Summer 2023</div>
                 <div class="project-description">Designed simulation and control software for Ferrobots - miniature grid robots for automated liquid transport in medical testing applications.</div>
                 <div class="links"><a href="https://github.com/LOL-png/Ferrobots/">GitHub</a></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Earlier Research (High School)</h2>
+
+        <div class="project has-thumb">
+            <div class="thumb"><video src="images/autobot_climb.mp4" poster="images/autobot_climb.jpg" autoplay muted loop playsinline></video></div>
+            <div class="project-body">
+                <div class="project-title">Column-climbing Robot for Real-time Bridge Inspection</div>
+                <div class="project-meta">Independent Project · Feb 2022 – May 2023</div>
+                <div class="authors"><strong>Howard Ji</strong></div>
+                <div class="project-description">Developed an autonomous multi-robot system capable of climbing columns and mapping surface cracks in real-time. Achieved 82.6% mean average precision while climbing at 4.7 cm/s on real bridges.</div>
+                <div class="venue"><strong>IEEE GlobConET 2023</strong> · <em>2024 Regeneron Science Talent Search Finalist</em></div>
+                <div class="links"><a href="https://ieeexplore.ieee.org/document/10150133">Paper</a></div>
+            </div>
+        </div>
+
+        <div class="project has-thumb">
+            <div class="thumb"><img src="images/pump_repressilator.jpg" alt="Repressilator: three repressors X, Y, Z" loading="lazy"></div>
+            <div class="project-body">
+                <div class="project-title">Stochastic and Deterministic Models of a Biological Oscillator</div>
+                <div class="project-meta">Read Lab, UC Irvine · Prof. Elizabeth Read, Dr. Junhao Gu · Jun 2022 – Aug 2023</div>
+                <div class="authors"><strong>Howard Ji</strong>, Jackson Solheid, Junhao Gu</div>
+                <div class="project-description">Compared stochastic and deterministic models of an oscillatory genetic circuit involving repressor proteins. Implemented the model in BioNetGen and investigated comparison techniques including periodograms, heat maps, and peak-finding.</div>
+                <div class="venue"><strong>PUMP Journal</strong></div>
+                <div class="links"><a href="https://doi.org/10.46787/pump.v6i0.3566">Paper</a></div>
             </div>
         </div>
     </div>

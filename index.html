@@ -121,10 +121,13 @@
             Hi, I'm Howard! I'm a student at Stanford University studying robotics and artificial intelligence.
         </p>
         <p>
+            <strong>Research interests:</strong> world models, world-action models, and video diffusion for robot learning; sim-to-real transfer.
+        </p>
+        <p>
             I'm passionate about developing intelligent robotic systems that can meaningfully interact with and assist humans. My research spans robot learning, computer vision, and medical imaging applications.
         </p>
         <p>
-            Currently, I'm working on world-action models and physics-aware video generation for robotics at the <a href="https://geometry.stanford.edu/">Stanford Geometric Computation Group</a> (Guibas Lab), and on TrAct, a track-based robot decision framework, at the <a href="https://svl.stanford.edu/">Stanford Vision and Learning Lab</a>. Previously, I worked on collaborative human-robot manipulation at the <a href="https://charm.stanford.edu/Main/HomePage">CHARM Lab</a>.
+            Currently, I'm working on 4D robot world models and world-action models at the <a href="https://geometry.stanford.edu/">Stanford Geometric Computation Group</a> (Guibas Lab) in collaboration with Toyota Research Institute, and on TrAct, a track-based robot decision framework, at the <a href="https://svl.stanford.edu/">Stanford Vision and Learning Lab</a>. Previously, I worked on collaborative human-robot manipulation at the <a href="https://charm.stanford.edu/Main/HomePage">CHARM Lab</a>.
         </p>
         <p>
             In the past, I've developed a column-climbing robot for infrastructure inspection that earned me recognition as a <em>2024 Regeneron Science Talent Search Finalist</em>.
@@ -138,20 +141,20 @@
         <h2>Research</h2>
 
         <div class="project">
-            <div class="project-title">Physics-Aware Video Generation for Robotics</div>
-            <div class="project-meta">Stanford Geometric Computation Group (Prof. Leonidas Guibas, Yang Zheng, Baoyang Deng), Stanford (June 2026 - Present)</div>
+            <div class="project-title">Steerable 4D Robot World Model</div>
+            <div class="project-meta">Stanford Geometric Computation Group (Prof. Leonidas Guibas, Yang Zheng, Dr. Yining Hong), Stanford (June 2026 - Present)</div>
             <div class="project-description">
-                Designing a two-expert diffusion architecture that jointly generates video and 3D point clouds for robot world models, drawing on video diffusion, world models, and inverse-dynamics.
-                <div class="highlight">Under review at CVPR 2027</div>
+                Fine-tuned a video diffusion model to jointly generate video and 3D point clouds, forming a 4D robot world model that agents can steer via metric 4D points. In collaboration with Toyota Research Institute.
+                <div class="highlight">First author • Under review at CVPR 2027 • <a href="https://drive.google.com/file/d/15SdD7899xrJI47C7cmqvAz-15wn21PAb/view?usp=sharing">Paper</a> • <a href="https://lol-png.github.io/bri4dge/">Project Page</a></div>
             </div>
         </div>
 
         <div class="project">
             <div class="project-title">JAM: Effective Coupling of World and Action in World-Action Model Pretraining</div>
-            <div class="project-meta">Stanford Geometric Computation Group (Prof. Leonidas Guibas, Yining Hong), Stanford (June 2026 - Present)</div>
+            <div class="project-meta">Stanford Geometric Computation Group (Prof. Leonidas Guibas, Dr. Yining Hong), Stanford (June 2026 - Present)</div>
             <div class="project-description">
-                Co-developed and trained JAM, a 6B-parameter world-action model that couples video and action streams through MM-DiT joint attention and 2D motion tracks; a single checkpoint adapts to single-arm, bimanual, mobile, and humanoid robots. Ran sim-pretrained to real Franka transfer experiments.
-                <div class="highlight">Second author • Under review at CVPR 2027</div>
+                Pretrained JAM, a 6B-parameter world-action model with multi-expert video and action streams coupled through joint attention; a single model adapts to mono-arm, bimanual, and mobile robots. In collaboration with Toyota Research Institute.
+                <div class="highlight">Second author • Under review at CVPR 2027 • <a href="https://arxiv.org/abs/2612.00657">arXiv</a></div>
             </div>
         </div>
 
@@ -160,7 +163,7 @@
             <div class="project-meta">Stanford Vision and Learning Lab (Prof. Fei-Fei Li, Prof. Jiajun Wu, Dr. Raven Huang, Yunzhi Zhang), Stanford (June 2025 - Present)</div>
             <div class="project-description">
                 Built TrAct, a robot decision framework that uses visual tracks to link a VLA policy, a track-conditioned video diffusion world model, and a VLM reward model. Improved task success from 27% to 55% in simulation and 49% to 76% on a real Franka arm, and demonstrated sim-to-real transfer and cross-embodiment generalization (Franka → UR5).
-                <div class="highlight">Co-first author • In submission at ICRA 2027 • <a href="https://arxiv.org/abs/2608.24101">arXiv</a> • <a href="https://lol-png.github.io/tract/">Project Page</a></div>
+                <div class="highlight">Co-first author • Oral at <a href="https://openreview.net/forum?id=VVWcT5VcYi">CoRL 2026 TAG Workshop</a> • Under review at ICRA 2027 • <a href="https://arxiv.org/abs/2608.24101">arXiv</a> • <a href="https://lol-png.github.io/tract/">Project Page</a></div>
             </div>
         </div>
 
@@ -176,7 +179,7 @@
             <div class="project-title">Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics</div>
             <div class="project-meta">Collaborative Haptics and Robotics in Medicine Lab (Prof. Allison Okamura, Dr. Alaa Eldin Abdelaal), Stanford (June 2025 - December 2025)</div>
             <div class="project-description">
-                Contributed to data collection for Open-H-Embodiment, the largest open dataset of medical robotic video with synchronized kinematics, spanning 50+ institutions and platforms including the da Vinci and dVRK. The dataset enabled GR00T-H, the first open vision-language-action foundation model for medical robotics, and Cosmos-H-Surgical-Simulator, a multi-embodiment surgical world model.
+                Designed the data collection platform for the multi-arm da Vinci surgical robot as part of Open-H-Embodiment, a collaboration with NVIDIA and 50+ institutions for the largest open dataset of medical robotic video with synchronized kinematics, spanning platforms including the da Vinci and dVRK. The dataset enabled GR00T-H, the first open vision-language-action foundation model for medical robotics, and Cosmos-H-Surgical-Simulator, a multi-embodiment surgical world model.
                 <div class="highlight">Co-author • In submission • <a href="https://arxiv.org/abs/2604.21017">arXiv</a> • <a href="https://open-h.github.io/open-h-embodiment/">Project Page</a></div>
             </div>
         </div>
@@ -261,11 +264,11 @@
     <div class="section">
         <h2>Skills</h2>
         <p>
-            <strong>Programming:</strong> Python, C++, Java, MATLAB<br>
-            <strong>Libraries & Frameworks:</strong> PyTorch, Jax, TensorFlow, ROS, SciPy, NumPy, BioNetGen<br>
-            <strong>Robotics & Simulation:</strong> ROS, Isaac Sim, Arduino, Raspberry Pi, CAD (Fusion 360)<br>
-            <strong>Focus Areas:</strong> Computer vision, robotics, deep learning, software development, hardware projects<br>
-            <strong>Tools:</strong> Git, Weights & Biases, GATE
+            <strong>Languages:</strong> Python, C++, C, Java, MATLAB<br>
+            <strong>ML &amp; Robotics Frameworks:</strong> PyTorch, JAX, TensorFlow, ROS 2, Isaac Sim/Lab, MuJoCo, OpenCV, NumPy, SciPy<br>
+            <strong>Robotics &amp; AI:</strong> Vision-language-action (VLA) models, world-action models, video diffusion, flow matching, action chunking, RL, sim-to-real transfer, 3D vision, SLAM<br>
+            <strong>Hardware &amp; Edge:</strong> NVIDIA Jetson AGX Thor, Lattice FPGA, LiDAR/stereo camera integration, Arduino, Raspberry Pi, Fusion 360<br>
+            <strong>Infra &amp; Tools:</strong> Docker, Kubernetes, GCP, AWS, Azure, Nebius, Git, Weights &amp; Biases
         </p>
     </div>
 </body>

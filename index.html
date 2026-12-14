@@ -98,6 +98,16 @@
             margin: 0 auto;
         }
 
+        .credit {
+            font-size: 0.7rem;
+            color: #999;
+            margin-top: 3px;
+        }
+
+        .credit a {
+            color: #999;
+        }
+
         .project-body {
             flex: 1;
             min-width: 0;
@@ -266,6 +276,26 @@
         <h2>Projects</h2>
 
         <div class="project has-thumb">
+            <div class="thumb"><video src="images/harp_g1.mp4" poster="images/harp_g1.jpg" autoplay muted loop playsinline></video></div>
+            <div class="project-body">
+                <div class="project-title">Humanoid Table Tennis</div>
+                <div class="project-meta">Humanoid Athletic Robotics Project (HARP), Stanford</div>
+                <div class="project-description">Teaching a Unitree G1 humanoid to play table tennis. Stereo cameras track the ball in 3D, and a whole-body policy trained with PPO in Isaac Lab, starting from human table tennis motion retargeted onto the G1, uses it to return shots on the real robot.</div>
+                <div class="venue"><strong>Ongoing</strong></div>
+            </div>
+        </div>
+
+        <div class="project has-thumb">
+            <div class="thumb"><video src="images/pupper_fetch_demo.mp4" poster="images/pupper_fetch_demo.jpg" autoplay muted loop playsinline controls></video></div>
+            <div class="project-body">
+                <div class="project-title">Pupper Plays Fetch</div>
+                <div class="project-meta">CS 123 Final Project, Stanford · Fall 2026</div>
+                <div class="project-description">A Stanford Pupper v3 quadruped with an SO-101 arm on its back that watches you throw a ping pong ball, chases it, picks it up with its own arm, and hands it back, or plays fetch by itself. Everything runs on board (Raspberry Pi 5 + Hailo-8L): a 10 Hz state machine, a fine-tuned YOLO ball detector, wrist-camera-guided grasping, and a walking policy retrained in simulation to carry the arm.</div>
+                <div class="links"><a href="https://pupper-fetch.github.io/">Project Page</a> <a href="https://github.com/Darrow8/pupper-final-project">GitHub</a></div>
+            </div>
+        </div>
+
+        <div class="project has-thumb">
             <div class="thumb"><video src="images/torq_drive.mp4" poster="images/torq.jpg" autoplay muted loop playsinline></video></div>
             <div class="project-body">
                 <div class="project-title">TORQ: Turn Any Car into a Self-Driving Vehicle</div>
@@ -286,32 +316,12 @@
         </div>
 
         <div class="project has-thumb">
-            <div class="thumb"><img src="images/hand_pose.svg" alt="3D hand keypoint skeleton" loading="lazy"></div>
+            <div class="thumb"><img src="images/hand_keypoints_grid.jpg" alt="Collage of hands with 21 predicted keypoints overlaid on each" loading="lazy"></div>
             <div class="project-body">
                 <div class="project-title">Robust Vision-Based 3D Hand-Object Manipulation Understanding</div>
                 <div class="project-meta">CS231n Deep Learning for Computer Vision, Stanford · Spring 2025</div>
-                <div class="project-description">Developed and trained a 400M+ parameter transformer model to convert monocular human video to 3D MANO hand poses, achieving 150 MPJPE accuracy.</div>
+                <div class="project-description">Developed and trained a 400M+ parameter transformer model to convert monocular human video to 3D MANO hand poses.</div>
                 <div class="links"><a href="https://github.com/LOL-png/CS231nProject">GitHub</a></div>
-            </div>
-        </div>
-
-        <div class="project has-thumb">
-            <div class="thumb"><img src="images/pet_ring.svg" alt="PET detector ring with line source" loading="lazy"></div>
-            <div class="project-body">
-                <div class="project-title">Single Source Calibration for Simultaneous PET Imaging</div>
-                <div class="project-meta">MIIL Lab, Stanford · Spring 2025</div>
-                <div class="project-description">Modeled Monte Carlo simulations in GATE for normalization of ringed PET devices using single line source calibration methods.</div>
-                <div class="links"><a href="https://github.com/LOL-png/PET2-Detector-Efficiency-Normalization">GitHub</a></div>
-            </div>
-        </div>
-
-        <div class="project has-thumb">
-            <div class="thumb"><img src="images/ferrobots.svg" alt="Grid of ferrobots moving droplets" loading="lazy"></div>
-            <div class="project-body">
-                <div class="project-title">Ferrobots Medical Testing Platform</div>
-                <div class="project-meta">I2BL Lab, UCLA · Summer 2023</div>
-                <div class="project-description">Designed simulation and control software for Ferrobots - miniature grid robots for automated liquid transport in medical testing applications.</div>
-                <div class="links"><a href="https://github.com/LOL-png/Ferrobots/">GitHub</a></div>
             </div>
         </div>
     </div>
